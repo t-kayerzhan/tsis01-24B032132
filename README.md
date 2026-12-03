@@ -1,15 +1,16 @@
-# TSIS #01 personal website
+# Tanzilya's Block World
 
-## Student
+TSIS #01 — Software Engineering. A multilingual personal portfolio for Tanzilya Kayerzhan, an Information Systems student at KBTU.
 
-## Links
+The site will use an original block-world aesthetic, HTML, CSS and JavaScript, with Kazakh, Russian and English content. No authentication or backend is planned.
 
-## Scope
+## Local preview
+After implementation, run `python3 -m http.server 8000 --directory src` from the repository root and visit the local server on port 8000.
 
-## How to run
+## Structure
+- src/: deployable website
+- docs/: requirements, design, testing and evidence
+- ai/: actual AI exchanges
+- submission/: release deliverables
 
-## Repository map
-
-
-> This repository is public. Never commit passwords, tokens, test logins or private data.
-> Every hosting platform and public URL used in this project must work over HTTPS.
+Acceptance criteria and iteration assignments are in docs/requirements.csv. Deployment and test results are pending.
