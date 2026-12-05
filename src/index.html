@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tanzilya's Block World | Tanzilya Kayerzhan</title>
+  <meta name="description" content="Interactive block-world portfolio of Tanzilya Kayerzhan, Information Systems student.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2372a844'/%3E%3Crect y='10' width='16' height='6' fill='%236b4a2f'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="nav.skip">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#intro" aria-label="Tanzilya's Block World">
+        <svg class="brand-cube" viewBox="0 0 32 32" width="28" height="28" role="img" aria-hidden="true" focusable="false">
+          <rect x="2" y="10" width="28" height="20" fill="#6b4a2f"/>
+          <rect x="2" y="10" width="28" height="8" fill="#72a844"/>
+          <rect x="2" y="10" width="28" height="3" fill="#8cc75a"/>
+          <rect x="2" y="10" width="3" height="20" fill="#5a3d26"/>
+          <rect x="27" y="10" width="3" height="20" fill="#5a3d26"/>
+          <rect x="8" y="20" width="4" height="3" fill="#8a6440"/>
+          <rect x="20" y="22" width="4" height="3" fill="#8a6440"/>
+        </svg>
+        <span class="brand-name">Tanzilya's Block World</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" data-i18n-aria="nav.aria" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#intro" data-i18n="nav.links.intro">Spawn Point</a></li>
+          <li><a href="#education" data-i18n="nav.links.education">Academy</a></li>
+          <li><a href="#subjects" data-i18n="nav.links.subjects">Skill Inventory</a></li>
+          <li><a href="#activities" data-i18n="nav.links.activities">Adventure Log</a></li>
+          <li><a href="#projects" data-i18n="nav.links.projects">Quest Chests</a></li>
+          <li><a href="#plans" data-i18n="nav.links.plans">Next Quest</a></li>
+          <li><a href="#contact" data-i18n="nav.links.contact">Contact</a></li>
+          <li><a href="#privacy" data-i18n="nav.links.privacy">World Rules</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-controls">
+        <div class="lang-switch" role="group" data-i18n-aria="lang.aria" aria-label="Language selection">
+          <button type="button" class="lang-btn" data-testid="lang-kk" data-lang="kk" aria-pressed="false">Қаз</button>
+          <button type="button" class="lang-btn" data-testid="lang-ru" data-lang="ru" aria-pressed="false">Рус</button>
+          <button type="button" class="lang-btn" data-testid="lang-en" data-lang="en" aria-pressed="true">Eng</button>
+        </div>
+        <button type="button" class="menu-btn" data-testid="menu" id="menu-btn" aria-expanded="false" aria-controls="site-nav" data-i18n="nav.menu">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section section-intro" data-section="intro" id="intro" aria-labelledby="intro-heading">
+      <div class="hero-art" role="img" data-i18n-img="sections.intro.heroAlt" aria-label="Grassy block world with sky, trees and a wooden sign">
+        <svg viewBox="0 0 800 260" preserveAspectRatio="xMidYMax slice" focusable="false" aria-hidden="true">
+          <rect width="800" height="260" fill="#79c0f0"/>
+          <rect x="60" y="40" width="70" height="14" fill="#ffffff" opacity="0.9"/>
+          <rect x="75" y="55" width="90" height="14" fill="#ffffff" opacity="0.9"/>
+          <rect x="560" y="30" width="80" height="14" fill="#ffffff" opacity="0.85"/>
+          <rect x="580" y="46" width="60" height="14" fill="#ffffff" opacity="0.85"/>
+          <circle cx="720" cy="50" r="26" fill="#ffe28a"/>
+          <rect y="200" width="800" height="60" fill="#72a844"/>
+          <rect y="200" width="800" height="12" fill="#8cc75a"/>
+          <rect y="212" width="800" height="48" fill="#6b4a2f"/>
+          <g>
+            <rect x="90" y="150" width="18" height="52" fill="#7a5230"/>
+            <rect x="60" y="110" width="78" height="18" fill="#4d8c3a"/>
+            <rect x="70" y="92" width="58" height="18" fill="#5aa044"/>
+            <rect x="80" y="74" width="38" height="18" fill="#6cb352"/>
+          </g>
+          <g>
+            <rect x="640" y="150" width="18" height="52" fill="#7a5230"/>
+            <rect x="610" y="110" width="78" height="18" fill="#4d8c3a"/>
+            <rect x="620" y="92" width="58" height="18" fill="#5aa044"/>
+            <rect x="630" y="74" width="38" height="18" fill="#6cb352"/>
+          </g>
+          <g>
+            <rect x="380" y="120" width="120" height="80" fill="#a9713d" stroke="#6b4a2f" stroke-width="6"/>
+            <rect x="392" y="132" width="96" height="24" fill="#c98f55"/>
+            <rect x="400" y="164" width="80" height="8" fill="#7a5230"/>
+            <rect x="400" y="178" width="60" height="8" fill="#7a5230"/>
+          </g>
+        </svg>
+      </div>
+      <div class="container">
+        <div class="hero-content">
+          <p class="hero-subtitle" data-i18n="sections.intro.subtitle">Hello, I am Tanzilya!</p>
+          <h1 id="intro-heading" class="hero-name" data-i18n="sections.intro.name">Tanzilya Kayerzhan</h1>
+          <p class="hero-role" data-i18n="sections.intro.role">Information Systems student</p>
+          <p class="hero-location" data-i18n="sections.intro.location">Almaty, Kazakhstan</p>
+          <p class="hero-text" data-i18n="sections.intro.text"></p>
+          <p class="hero-welcome" data-i18n="sections.intro.welcome"></p>
+          <p class="scroll-hint" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 16 16" focusable="false" aria-hidden="true"><rect x="6" y="2" width="4" height="8" fill="currentColor"/><rect x="2" y="6" width="12" height="4" fill="currentColor"/></svg>
+            <span data-i18n="sections.intro.scroll">Keep walking down</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" data-section="education" id="education" aria-labelledby="education-heading">
+      <div class="container">
+        <h2 id="education-heading" class="section-heading" data-i18n="sections.education.heading">Academy</h2>
+        <p class="section-subtitle" data-i18n="sections.education.subtitle">My educational journey</p>
+        <div class="card-grid">
+          <article class="block-card">
+            <div class="block-card-top" aria-hidden="true"><span></span><span></span><span></span></div>
+            <h3 data-i18n="sections.education.uniTitle">Kazakh-British Technical University</h3>
+            <p class="card-strong" data-i18n="sections.education.uniDegree">Bachelor — Information Systems</p>
+            <p data-i18n="sections.education.uniGrad">Expected graduation: June 2028</p>
+            <p data-i18n="sections.education.uniText"></p>
+          </article>
+          <article class="block-card">
+            <div class="block-card-top" aria-hidden="true"><span></span><span></span><span></span></div>
+            <h3 data-i18n="sections.education.schoolTitle">School No. 24</h3>
+            <p data-i18n="sections.education.schoolText"></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" data-section="subjects" id="subjects" aria-labelledby="subjects-heading">
+      <div class="container">
+        <h2 id="subjects-heading" class="section-heading" data-i18n="sections.subjects.heading">Skill Inventory</h2>
+        <p class="section-subtitle" data-i18n="sections.subjects.subtitle"></p>
+        <h3 class="sub-heading" data-i18n="sections.subjects.skillsTitle">Technical skills</h3>
+        <div class="skill-groups">
+          <div class="skill-group">
+            <h4 data-i18n="sections.subjects.langsTitle">Programming languages</h4>
+            <ul class="chip-list" data-i18n-list="sections.subjects.skills.langs"></ul>
+          </div>
+          <div class="skill-group">
+            <h4 data-i18n="sections.subjects.webTitle">Web &amp; mobile</h4>
+            <ul class="chip-list" data-i18n-list="sections.subjects.skills.web"></ul>
+          </div>
+          <div class="skill-group">
+            <h4 data-i18n="sections.subjects.dataTitle">Data &amp; analytics</h4>
+            <ul class="chip-list" data-i18n-list="sections.subjects.skills.data"></ul>
+          </div>
+          <div class="skill-group">
+            <h4 data-i18n="sections.subjects.toolsTitle">Tools</h4>
+            <ul class="chip-list" data-i18n-list="sections.subjects.skills.tools"></ul>
+          </div>
+        </div>
+        <h3 class="sub-heading" data-i18n="sections.subjects.subjectsTitle">Selected subjects</h3>
+        <ul class="subject-list" data-i18n-list="sections.subjects.subjectsList"></ul>
+      </div>
+    </section>
+
+    <section class="section" data-section="activities" id="activities" aria-labelledby="activities-heading">
+      <div class="container">
+        <h2 id="activities-heading" class="section-heading" data-i18n="sections.activities.heading">Adventure Log</h2>
+        <p class="section-subtitle" data-i18n="sections.activities.subtitle"></p>
+        <div class="card-grid two-col">
+          <div class="block-card">
+            <h3 data-i18n="sections.activities.interestsTitle">My interests</h3>
+            <ul class="chip-list" data-i18n-list="sections.activities.interests"></ul>
+          </div>
+          <div class="block-card">
+            <h3 data-i18n="sections.activities.experienceTitle">My experience</h3>
+            <p data-i18n="sections.activities.experience"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" data-section="projects" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <h2 id="projects-heading" class="section-heading" data-i18n="sections.projects.heading">Quest Chests</h2>
+        <p class="section-subtitle" data-i18n="sections.projects.subtitle"></p>
+        <div class="chest-grid" id="chest-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" data-section="plans" id="plans" aria-labelledby="plans-heading">
+      <div class="container">
+        <h2 id="plans-heading" class="section-heading" data-i18n="sections.plans.heading">Next Quest</h2>
+        <p class="section-subtitle" data-i18n="sections.plans.subtitle"></p>
+        <div class="plans-card block-card">
+          <p data-i18n="sections.plans.text"></p>
+          <p class="card-strong" data-i18n="sections.plans.internship"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" data-section="contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <h2 id="contact-heading" class="section-heading" data-i18n="sections.contact.heading">Contact</h2>
+        <p class="section-subtitle" data-i18n="sections.contact.subtitle"></p>
+        <div class="contact-card block-card">
+          <svg class="contact-icon" viewBox="0 0 24 24" width="40" height="40" role="img" data-i18n-img="sections.contact.githubAlt" aria-label="My GitHub profile" focusable="false">
+            <path fill="currentColor" d="M12 1.5C6.2 1.5 1.5 6.2 1.5 12c0 4.6 3 8.6 7.2 10 .5.1.7-.2.7-.5v-1.9c-2.9.6-3.5-1.2-3.5-1.2-.5-1.2-1.2-1.5-1.2-1.5-1-.7.1-.7.1-.7 1 .1 1.6 1.1 1.6 1.1.9 1.6 2.5 1.1 3.1.9.1-.7.4-1.1.7-1.4-2.3-.3-4.8-1.2-4.8-5.1 0-1.1.4-2.1 1.1-2.8-.1-.3-.5-1.4.1-2.8 0 0 .9-.3 2.9 1.1a10 10 0 0 1 5.2 0c2-1.4 2.9-1.1 2.9-1.1.6 1.4.2 2.5.1 2.8.7.7 1.1 1.7 1.1 2.8 0 3.9-2.5 4.8-4.8 5.1.4.3.7 1 .7 2v3c0 .3.2.6.7.5a10.5 10.5 0 0 0 7.2-10c0-5.8-4.7-10.5-10.5-10.5Z"/>
+          </svg>
+          <p data-i18n="sections.contact.text"></p>
+          <a class="btn" href="https://github.com/t-kayerzhan" rel="noopener" data-i18n="sections.contact.githubLabel">github.com/t-kayerzhan</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" data-section="privacy" id="privacy" aria-labelledby="privacy-heading">
+      <div class="container">
+        <h2 id="privacy-heading" class="section-heading" data-i18n="sections.privacy.heading">World Rules</h2>
+        <p class="section-subtitle" data-i18n="sections.privacy.subtitle"></p>
+        <ul class="privacy-list" data-i18n-list="sections.privacy.items"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><span data-i18n="sections.footer.made">Made by Tanzilya Kayerzhan</span> · <span data-i18n="sections.footer.year">2026</span></p>
+  </footer>
+
+  <script src="translations.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
