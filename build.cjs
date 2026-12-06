@@ -1,0 +1,1 @@
+const fs = require("node:fs"); fs.accessSync("src/index.html"); fs.mkdirSync("dist",{recursive:true}); fs.cpSync("src","dist",{recursive:true});
