@@ -27,7 +27,7 @@ https://github.com/t-kayerzhan/tsis01-24B032132
 ## Release tag
 
 Planned final release: v1.0.
-The tag will be created after submission materials are completed.
+The v1.0 release tag has been published on GitHub.
 
 ## Launch date
 

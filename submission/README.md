@@ -20,7 +20,7 @@ Project: Tanzilya's Block World
 - Alternative demo: https://t-kayerzhan-tsis01-2-vxrj.bolt.host/
 - Repository: https://github.com/t-kayerzhan/tsis01-24B032132
 - Development platform: Bolt.new
-- Release: v1.0 (tag pending)
+- Release: v1.0
 
 The portfolio supports Kazakh, Russian and English.
 No registration or test credentials are required.
