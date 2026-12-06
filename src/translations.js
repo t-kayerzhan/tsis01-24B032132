@@ -4,8 +4,8 @@
 const T = {
   "kk": {
     "meta": {
-      "title": "Танзыланың Блок Әлемі | Tanzilya Kayerzhan",
-      "description": "Танзыла Кайыржан — ақпараттық жүйелер студентінің интерактивті портфолиосы."
+      "title": "Танзиляның Блок Әлемі | Tanzilya Kayerzhan",
+      "description": "Танзиля Қаержан — ақпараттық жүйелер студентінің интерактивті портфолиосы."
     },
     "nav": {
       "menu": "Мәзір",
@@ -33,11 +33,11 @@ const T = {
       "intro": {
         "heading": "Бастау нүктесі",
         "subtitle": "Сәлеметсіз бе, мен — Танзыла!",
-        "name": "Танзыла Кайыржан",
+        "name": "Танзиля Қаержан",
         "role": "Ақпараттық жүйелер студенті",
         "location": "Алматы, Қазақстан",
-        "university": "ҚазБТУ (Қазақ-Британ техникалық университеті)",
-        "text": "Мен ҚазБТУ-да «Ақпараттық жүйелер» мамандығы бойынша оқимын және 2028 жылдың маусымында білім алуды аяқтаймын. Мен код жазуды, жаңа технологияларды үйренуді және өз идеяларымды жұмыс істейтін жобаларға айналдыруды жақсы көремін.",
+        "university": "ҚБТУ (Қазақ-Британ техникалық университеті)",
+        "text": "Мен ҚБТУ-да «Ақпараттық жүйелер» мамандығы бойынша оқимын және 2028 жылдың маусымында білім алуды аяқтаймын. Мен код жазуды, жаңа технологияларды үйренуді және өз идеяларымды жұмыс істейтін жобаларға айналдыруды жақсы көремін.",
         "welcome": "Блок әлеміме қош келдіңіз! Көгалда серуендеңіз және менің жұмысыммен танысыңыз.",
         "scroll": "Төмен қарай жүре беріңіз",
         "heroAlt": "Көгалдалған блок әлемі: аспан, ағаштар және ағаш тақта"
@@ -114,8 +114,8 @@ const T = {
             "type": "Angular + Django REST Framework",
             "desc": "Жануарларды босатын үйге берудің командалық платформасы.",
             "role": "Мен үлесім: фронтенд, маршрутизация, аутентификация және API интеграциясы, сондай-ақ бэкендке үлес.",
-            "link": "https://github.com/keneskhqn/Web-Dev-Project",
-            "linkLabel": "Басты код"
+            "link": "https://pawmatch-pi.vercel.app/login",
+            "linkLabel": "Демо"
           },
           {
             "name": "University Management System",
@@ -154,7 +154,7 @@ const T = {
         "subtitle": "Құпиялық туралы мәлімдеме",
         "items": [
           "Портфолио тіркелуді немесе формалар арқылы жеке деректерді жинамайды.",
-          "Тіл таңдауы localStorage арқылы сіздің браузеріңізде сақталуы мүмкін. Оны браузер параметрлері арқылы өшіруге болады.",
+          "Таңдалған тіл, тақырып (күн/түн) және қаралған бөлімдердің идентификаторлары браузерде localStorage арқылы сақталуы мүмкін. Басқа деректер сақталмайды. Оларды браузер баптауларынан (сайт деректері) өшіруге болады.",
           "Сыртқы вебсайттардың өз құпиялық саясаттары бар.",
           "Хостинг провайдері өз саясатына сәйкес стандартты техникалық журналдарды өңдеуі мүмкін."
         ]
@@ -196,7 +196,7 @@ const T = {
       "intro": {
         "heading": "Точка появления",
         "subtitle": "Здравствуйте, я Танзила!",
-        "name": "Танзила Кайыржан",
+        "name": "Танзиля Каержан",
         "role": "Студентка информационных систем",
         "location": "Алматы, Казахстан",
         "university": "КБТУ (Казахстанско-Британский технический университет)",
@@ -277,8 +277,8 @@ const T = {
             "type": "Angular + Django REST Framework",
             "desc": "Командная платформа для пристройства животных.",
             "role": "Мой вклад: фронтенд, маршрутизация, аутентификация и интеграция API, а также вклад в бэкенд.",
-            "link": "https://github.com/keneskhqn/Web-Dev-Project",
-            "linkLabel": "Исходный код"
+            "link": "https://pawmatch-pi.vercel.app",
+            "linkLabel": "Демо"
           },
           {
             "name": "University Management System",
@@ -317,7 +317,7 @@ const T = {
         "subtitle": "Заявление о конфиденциальности",
         "items": [
           "Портфолио не требует регистрации и не собирает личные данные через формы.",
-          "Выбранный язык может храниться в вашем браузере через localStorage. Его можно очистить в настройках браузера.",
+          "Выбранный язык, тема (день/ночь) и идентификаторы посещённых разделов могут храниться в вашем браузере через localStorage. Другие данные не сохраняются. Их можно удалить в настройках браузера (данные сайта).",
           "Внешние сайты имеют собственные политики конфиденциальности.",
           "Хостинг-провайдер может обрабатывать стандартные технические журналы согласно своей политике."
         ]
@@ -440,8 +440,8 @@ const T = {
             "type": "Angular + Django REST Framework",
             "desc": "Team animal adoption platform.",
             "role": "My contribution: frontend, routing, authentication and API integration, with backend contributions.",
-            "link": "https://github.com/keneskhqn/Web-Dev-Project",
-            "linkLabel": "Source code"
+            "link": "https://pawmatch-pi.vercel.app",
+            "linkLabel": "Demo"
           },
           {
             "name": "University Management System",
@@ -464,7 +464,6 @@ const T = {
       "plans": {
         "heading": "Next Quest",
         "subtitle": "My professional goals",
-        "text": "I want to explore software development, backend/full-stack engineering and data-related roles.",
         "internship": "My next step is to pursue an IT internship.",
         "cta": "View my GitHub"
       },
@@ -480,7 +479,7 @@ const T = {
         "subtitle": "Privacy statement",
         "items": [
           "The portfolio does not require registration or collect personal information through forms.",
-          "Your selected language may be stored in your browser using localStorage. You can clear it in your browser settings.",
+          "Your selected language, theme (day/night) and visited section IDs may be stored in your browser using localStorage. No other data is stored. You can clear it in your browser settings (site data).",
           "External websites have their own privacy policies.",
           "The hosting provider may process standard technical access logs under its own policy."
         ]
@@ -496,3 +495,29 @@ const T = {
 if (typeof module !== "undefined" && module.exports) {
   module.exports = T;
 }
+
+// Iteration 2 UI strings (theme, progress, achievements, chests, intro).
+const UI = {"en": {"day": "Day", "night": "Night", "theme": "Toggle day/night mode", "prog": "Exploration", "ach": "Achievement unlocked", "all": "World fully explored!", "open": "Open chest", "close": "Close chest", "skip": "Skip intro", "role": "My role", "tech": "Technologies", "intro": ["Generating terrain...", "Preparing inventory...", "Loading achievements...", "Opening adventure map...", "World ready!"]}, "ru": {"day": "День", "night": "Ночь", "theme": "Переключить день/ночь", "prog": "Исследование", "ach": "Достижение получено", "all": "Мир полностью исследован!", "open": "Открыть сундук", "close": "Закрыть сундук", "skip": "Пропустить заставку", "role": "Моя роль", "tech": "Технологии", "intro": ["Генерация местности...", "Подготовка инвентаря...", "Загрузка достижений...", "Открываем карту приключений...", "Мир готов!"]}, "kk": {"day": "Күн", "night": "Түн", "theme": "Күн/түн режимін ауыстыру", "prog": "Зерттеу", "ach": "Жетістік ашылды", "all": "Әлем толық зерттелді!", "open": "Сандықты ашу", "close": "Сандықты жабу", "skip": "Кіріспені өткізу", "role": "Менің рөлім", "tech": "Технологиялар", "intro": ["Жер бедері жасалуда...", "Инвентарь дайындалуда...", "Жетістіктер жүктелуде...", "Саяхат картасы ашылуда...", "Әлем дайын!"]}};
+
+// Iteration 2.1: hero strings.
+T.en.hero = {"explore": "Explore My World", "projects": "View Projects", "cap1": "hello from the forest", "cap2": "exploring new worlds", "alt1": "Profile photo of Tanzilya, first frame", "alt2": "Profile photo of Tanzilya, second frame", "slot": "Progress"};
+T.ru.hero = {"explore": "Исследовать мой мир", "projects": "Смотреть проекты", "cap1": "привет из леса", "cap2": "в поиске новых миров", "alt1": "Фото Танзили, первая рамка", "alt2": "Фото Танзили, вторая рамка", "slot": "Прогресс"};
+T.kk.hero = {"explore": "Менің әлемімді зерттеу", "projects": "Жобаларды көру", "cap1": "орманнан сәлем", "cap2": "жаңа әлемдерді зерттеп жүрмін", "alt1": "Танзыланың фотосы, бірінші жақтау", "alt2": "Танзыланың фотосы, екінші жақтау", "slot": "Прогресс"};
+
+const EXTRA = {"en": {"distinction": "Altyn Belgi distinction", "library": "Knowledge Library", "memories": "Adventure Memories", "map": "Adventure Map", "mapHint": "Choose a landmark to explore. A check marks a visited location.", "close": "Close", "prev": "Previous", "next": "Next", "overview": "Overview", "topics": "Key topics", "practice": "Practical application", "reflection": "Learning goal", "skillHint": "Select a skill to inspect it.", "photo": "Open photo", "visited": "Visited", "unvisited": "Not visited", "courses": [["Building reliable software", "Requirements, design, testing, version control", "Plan features and verify acceptance criteria", "Connect design decisions with working software."], ["Creating web applications", "HTML, CSS, JavaScript, APIs", "Build responsive interfaces and connect services", "Make interfaces usable across devices."], ["Organising code around objects", "Classes, encapsulation, inheritance, polymorphism", "Model responsibilities in maintainable code", "Keep responsibilities clear."], ["Managing structured information", "SQL, relational models, keys, normalisation", "Design schemas and query records", "Keep data consistent."], ["Building mobile interfaces", "Dart, widgets, state, navigation", "Create mobile screens and manage application state", "Make mobile interactions intuitive."], ["Learning patterns from data", "Preprocessing, features, models, evaluation", "Compare models on held-out data", "Interpret results carefully."], ["Understanding computer hardware", "CPU, memory, instructions, parallelism", "Reason about performance and resource use", "Understand what happens below the code."], ["Protecting information systems", "Threats, access control, network security", "Identify risks and choose mitigations", "Consider security from the beginning."], ["Connecting technology and business", "Business processes, stakeholders, value", "Align system features with business needs", "Understand why a solution matters."]], "quests": [["Mastercard × AIESEC KZ", "Case Championship · Participation certificate", "A real business case, evidence-based recommendations and presentation. The format allowed Power BI, Python and AI tools."], ["Work & Travel USA", "Summer 2026 · Wildwood, New Jersey", "Waitress at Santorini Restaurant; customer service, teamwork, communication and adaptability in an international environment."], ["Mathematics Tutor", "Little_Harvard · Sep 2024 – Apr 2025", "Mathematics tutoring."], ["Student Curator", "OK_Bolashak · Sep – Dec 2024", "Student support and guidance."]], "interests": ["Reading", "Drawing", "Mathematics", "Ice skating", "Hiking around Almaty", "Simple synthesizer melodies", "Amusement rides", "Favourite series: Teen Wolf"], "future": ["To add new projects to a profile-related roles", "Find IT internship opportunities", "Develop technical and professional skills"]}, "ru": {"distinction": "Знак отличия «Алтын белгі»", "library": "Библиотека знаний", "memories": "Воспоминания о приключениях", "map": "Карта приключений", "mapHint": "Выберите место на карте. Галочка отмечает посещённый раздел.", "close": "Закрыть", "prev": "Назад", "next": "Далее", "overview": "Обзор", "topics": "Основные темы", "practice": "Практическое применение", "reflection": "Цель обучения", "skillHint": "Выберите навык, чтобы узнать о нём больше.", "photo": "Открыть фото", "visited": "Посещено", "unvisited": "Не посещено", "courses": [["Разработка надёжного ПО", "Требования, проектирование, тестирование, Git", "Планировать функции и проверять критерии приёмки", "Связывать проектирование с реализацией."], ["Создание веб-приложений", "HTML, CSS, JavaScript, API", "Создавать адаптивные интерфейсы", "Учитывать разные устройства."], ["Организация кода с помощью объектов", "Классы, инкапсуляция, наследование, полиморфизм", "Распределять ответственность между классами", "Писать понятный код."], ["Управление структурированными данными", "SQL, модели, ключи, нормализация", "Проектировать схемы и запросы", "Обеспечивать целостность данных."], ["Разработка мобильных приложений", "Dart, виджеты, состояние, навигация", "Создавать экраны и управлять состоянием", "Делать интерфейс удобным."], ["Поиск закономерностей в данных", "Подготовка данных, признаки, модели, оценка", "Сравнивать модели на тестовых данных", "Внимательно интерпретировать результаты."], ["Устройство компьютера", "Процессор, память, инструкции, параллелизм", "Анализировать производительность", "Понимать работу аппаратного обеспечения."], ["Защита информационных систем", "Угрозы, доступ, безопасность сетей", "Выявлять риски и меры защиты", "Учитывать безопасность с начала разработки."], ["Связь технологий и бизнеса", "Бизнес-процессы, заинтересованные стороны, ценность", "Согласовывать функции с потребностями бизнеса", "Понимать пользу решения."]], "quests": [["Mastercard × AIESEC KZ", "Кейс-чемпионат · Сертификат участника", "Реальный бизнес-кейс, обоснованное решение и презентация. Формат допускал Power BI, Python и ИИ."], ["Work & Travel USA", "Лето 2026 · Уайлдвуд, Нью-Джерси", "Официантка в Santorini Restaurant: общение с клиентами, командная работа и адаптация в международной среде."], ["Репетитор по математике", "Little_Harvard · сентябрь 2024 – апрель 2025", "Занятия по математике."], ["Студенческий куратор", "OK_Bolashak · сентябрь – декабрь 2024", "Поддержка студентов."]], "interests": ["Чтение", "Рисование", "Математика", "Катание на коньках", "Походы в горы Алматы", "Простые мелодии на синтезаторе", "Аттракционы", "Любимый сериал: Teen Wolf"], "future": [ "заполнить профиль новыми проектами", "Искать IT-стажировку", "Развивать технические и профессиональные навыки"]}, "kk": {"distinction": "«Алтын белгі» иегері", "library": "Білім кітапханасы", "memories": "Саяхат естеліктері", "map": "Саяхат картасы", "mapHint": "Картадағы орынды таңдаңыз. Қанат белгісі ашылған бөлімді көрсетеді.", "close": "Жабу", "prev": "Алдыңғы", "next": "Келесі", "overview": "Шолу", "topics": "Негізгі тақырыптар", "practice": "Практикада қолдану", "reflection": "Оқу мақсаты", "skillHint": "Дағды туралы білу үшін оны таңдаңыз.", "photo": "Фотосуретті ашу", "visited": "Ашылды", "unvisited": "Ашылмаған", "courses": [["Сенімді бағдарламалық жасақтама әзірлеу", "Талаптар, жобалау, тестілеу, нұсқаларды басқару", "Функцияларды жоспарлау және қабылдау шарттарын тексеру", "Жобалауды іске асырумен байланыстыру."], ["Веб-қосымшалар жасау", "HTML, CSS, JavaScript, API", "Бейімделгіш интерфейстер жасау", "Әр түрлі құрылғыны ескеру."], ["Кодты объектілер арқылы ұйымдастыру", "Кластар, инкапсуляция, мұрагерлік, полиморфизм", "Кластардың міндеттерін бөлу", "Түсінікті код жазу."], ["Құрылымдалған деректерді басқару", "SQL, реляциялық модельдер, кілттер, қалыпқа келтіру", "Деректер қорын жобалау және сұрау салу", "Деректердің тұтастығын сақтау."], ["Мобильді қосымшалар әзірлеу", "Dart, виджеттер, күй, навигация", "Экрандар жасау және қосымша күйін басқару", "Қолдануға ыңғайлы интерфейс жасау."], ["Деректерден заңдылықтарды табу", "Деректерді дайындау, белгілер, модельдер, бағалау", "Модельдерді тест деректерімен салыстыру", "Нәтижелерді мұқият түсіндіру."], ["Компьютер құрылысын түсіну", "Процессор, жад, нұсқаулар, параллель есептеу", "Өнімділік пен ресурстарды талдау", "Аппараттық құралдардың жұмысын түсіну."], ["Ақпараттық жүйелерді қорғау", "Қауіптер, қолжетімділікті басқару, желі қауіпсіздігі", "Тәуекелдерді анықтау және қорғаныс шараларын таңдау", "Қауіпсіздікті бастапқы кезеңде ескеру."], ["Технология мен бизнестің байланысы", "Бизнес үдерістер, мүдделі тараптар, құндылық", "Жүйе функцияларын бизнес қажеттілігіне сәйкестендіру", "Шешімнің пайдасын түсіну."]], "quests": [["Mastercard × AIESEC KZ", "Кейс-чемпионат · Қатысу сертификаты", "Нақты бизнес мәселесін шешу, дәлелді ұсыныстар әзірлеу және таныстыру. Power BI, Python және ЖИ құралдарын қолдануға рұқсат берілді."], ["Work & Travel USA", "2026 жылдың жазы · Уайлдвуд, Нью-Джерси", "Santorini Restaurant мейрамханасында даяшы: клиенттермен қарым-қатынас, топтық жұмыс және халықаралық ортаға бейімделу."], ["Математика репетиторы", "Little_Harvard · 2024 қыркүйек – 2025 сәуір", "Математикадан сабақ беру."], ["Студенттер кураторы", "OK_Bolashak · 2024 қыркүйек – желтоқсан", "Студенттерге қолдау көрсету."]], "interests": ["Кітап оқу", "Сурет салу", "Математика", "Коньки тебу", "Алматы тауларында жаяу серуендеу", "Синтезаторда қарапайым әуендер ойнау", "Аттракциондар", "Сүйікті телехикаям: Teen Wolf"], "future": ["жұмыс профилді жаңа жобалармен толтыру", "IT тағылымдамасын іздеу", "Техникалық және кәсіби дағдыларды дамыту"]}};
+for (const l of ["en","ru","kk"]) T[l].extra=EXTRA[l];
+T.kk.sections.intro.role="«Ақпараттық жүйелер» мамандығының студенті";
+T.kk.sections.intro.welcome="Менің блоктар әлеміме қош келдіңіз! Жобаларыммен танысып, әлемімді зерттеңіз.";
+T.kk.sections.education.uniText="Қазіргі уақытта «Ақпараттық жүйелер» мамандығы бойынша бакалавриатта оқимын.";
+T.kk.sections.education.uniGrad="Оқуды аяқтау мерзімі: 2028 жылдың маусымы";
+T.kk.sections.subjects.heading=T.kk.nav.links.subjects="Дағдылар қоржыны";
+T.kk.sections.projects.heading=T.kk.nav.links.projects="Жоба сандықтары";
+T.kk.sections.activities.heading=T.kk.nav.links.activities="Саяхат күнделігі";
+T.kk.sections.projects.items[1].desc="Бөлмелердің бос екенін анықтауға, сүзгілеуге және брондау қайшылықтарын тексеруге арналған жеке жоба.";
+T.kk.sections.projects.items[2].desc="Жануарларға жаңа үй табуға арналған топтық платформа.";
+T.kk.sections.projects.items[2].role="Менің үлесім: фронтенд, маршруттау, аутентификация, API интеграциясы және бэкенд жұмыстары.";
+T.kk.sections.projects.items[4].role="Менің үлесім: деректерді бастапқы талдау, белгілерді дайындау және модельді бағалау.";
+T.kk.extra.mapHint="Картадағы орынды таңдаңыз. Құсбелгі ашылған бөлімді көрсетеді.";
+T.en.brand = "Tanzilya's Block World";
+T.ru.brand = "Блочный мир Танзили";
+T.kk.brand = "Танзиляның блоктар әлемі";
