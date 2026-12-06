@@ -1,0 +1,18 @@
+sequenceDiagram
+    actor Visitor
+    participant UI as Portfolio Interface
+    participant App as JavaScript Controller
+    participant Dictionary as Translation Dictionary
+    participant Storage as localStorage
+
+    Visitor->>UI: Select preferred language
+    UI->>App: Language selection
+    App->>Dictionary: Retrieve translated content
+    Dictionary-->>App: Selected language strings
+    App->>UI: Update text, title and HTML lang
+    App->>Storage: Save language preference
+    UI-->>Visitor: Display translated portfolio
+    Visitor->>UI: Reload page
+    App->>Storage: Read saved preference
+    Storage-->>App: Selected language
+    App->>UI: Restore translated interface

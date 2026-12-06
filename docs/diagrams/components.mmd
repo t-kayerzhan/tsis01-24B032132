@@ -1,0 +1,13 @@
+flowchart TD
+    U[Visitor] --> B[Web Browser]
+    H[HTTPS Hosting] --> B
+    B --> HTML[index.html]
+    HTML --> CSS[styles.css]
+    HTML --> JS[app.js]
+    HTML --> ADV[adventure.js]
+    JS --> T[translations.js]
+    ADV --> T
+    JS --> LS[(Browser localStorage)]
+    ADV --> LS
+    HTML --> AS[Local Assets]
+    HTML --> EX[External Project Links]
