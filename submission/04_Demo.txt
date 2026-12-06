@@ -7,4 +7,3 @@ Known limitations:
 - Browser preferences and exploration progress are device-specific.
 - External project demos depend on third-party hosting availability.
 - Testing does not cover every browser and device.
-- Course-specific InfinityFree deployment and HTTPS evidence remain pending.
