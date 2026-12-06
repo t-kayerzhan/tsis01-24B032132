@@ -81,3 +81,12 @@ supported languages.
 
 The original diagrams describe the initial design. Additional
 features introduced during iteration 2 extend that design.
+
+## Diagram reconstruction
+
+The original design diagrams were created in draw.io.
+Their screenshots are preserved in docs/evidence/T3/.
+
+Editable Mermaid diagrams were reconstructed to reflect
+the final implementation. The original screenshots remain
+evidence of the initial design stage.
