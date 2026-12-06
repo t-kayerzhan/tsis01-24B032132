@@ -91,6 +91,12 @@ Relevant commits:
 
 Netlify remains the primary production URL.
 
-## Course hosting requirement
+## Course hosting requirement: InfinityFree
 
-InfinityFree deployment is required by the Lesson 14 task. No InfinityFree deployment evidence was supplied. The Netlify and Bolt public URLs are recorded above; the InfinityFree upload, HTTPS confirmation and final hosted retest remain outstanding.
+Public URL: https://tsis01-24b032132.infinityfree.io/
+
+On 6 December 2026, a free InfinityFree hosting account and subdomain were created. The static website files and assets were uploaded through File Manager into htdocs. The student confirmed that the website opened using mobile internet. An earlier Wi-Fi attempt timed out; the hosting dashboard displayed a DNS caching warning. No application code was changed for this deployment.
+
+The account and uploaded files were shown in screenshots. HTTPS certificate status and a complete desktop/mobile retest of all three languages and interactions on InfinityFree have not yet been independently confirmed. Netlify and Bolt remain available as alternative demos.
+
+Evidence to retain in docs/evidence/T8/: domain overview, htdocs file listing and hosted-site screenshots after testing.

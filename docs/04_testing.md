@@ -115,3 +115,7 @@ https://6b158542d86775935183fdc4--tsis01-24b032132.netlify.app/
 ## Final archive audit
 
 The static build and JavaScript syntax checks were rerun successfully. Static HTML markers and asset references were checked. See docs/evidence/T6/final_static_checks.txt. The browser executable was unavailable for a fresh automated run. FAIL in tests.csv includes acceptance criteria not fully established by the available evidence; it does not necessarily indicate an observed functional defect.
+
+## Additional InfinityFree deployment check
+
+On 6 December 2026 the student reported that the uploaded site opened over mobile internet after an initial Wi-Fi timeout. The hosting file listing showed the HTML, CSS, JavaScript and assets directory. A complete InfinityFree-specific functional and HTTPS retest remains to be recorded.

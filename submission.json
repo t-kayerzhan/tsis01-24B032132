@@ -1,7 +1,7 @@
 {
   "student_id": "24B032132",
   "full_name": "Tanzilya Kayerzhan",
-  "group": "SE (Thu 14:00–17:00)",
+  "group": "SE (Thu 14:00\u201317:00)",
   "site_url": "https://tsis01-24b032132.netlify.app/",
   "repo_url": "https://github.com/t-kayerzhan/tsis01-24B032132",
   "release_tag": "v1.0",
@@ -17,6 +17,6 @@
     "Browser preferences and progress are local to each browser.",
     "External project availability depends on third-party hosts.",
     "Bolt editor may require authorization.",
-    "InfinityFree deployment not yet evidenced."
+    "InfinityFree access was confirmed via mobile internet; full hosted retesting is not yet recorded."
   ]
 }

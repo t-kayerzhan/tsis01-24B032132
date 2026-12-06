@@ -1,9 +1,11 @@
 URL: https://tsis01-24b032132.netlify.app/
 Alternative demo: https://t-kayerzhan-tsis01-2-vxrj.bolt.host/
-Commit: v1.0
+Course hosting (InfinityFree): https://tsis01-24b032132.infinityfree.io/
+Commit: v1.0 (tag pending)
 Test credentials: Not required. The website has no authentication.
 
 Known limitations:
 - Browser preferences and exploration progress are device-specific.
 - External project demos depend on third-party hosting availability.
 - Testing does not cover every browser and device.
+- InfinityFree was accessible via mobile internet; availability initially differed by network. Full hosted retesting is not yet recorded.

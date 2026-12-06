@@ -4,3 +4,4 @@ Vibe platform project: https://bolt.new/~/github-gaz7ghnp
 Published Bolt website: https://t-kayerzhan-tsis01-2-vxrj.bolt.host/
 Production website: https://tsis01-24b032132.netlify.app/
 Note: The Bolt editor link may require authorization.
+Course hosting: https://tsis01-24b032132.infinityfree.io/

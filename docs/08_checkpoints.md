@@ -64,3 +64,5 @@ Evidence:
 
 Final release information is recorded in submission.json
 after completion of the submission materials.
+
+Additional launch evidence: an InfinityFree free subdomain was created and website files uploaded; the student confirmed access over mobile internet on 6 December 2026.

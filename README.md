@@ -33,7 +33,7 @@ and future career plans.
 - Vanilla JavaScript
 - Node.js for static build preparation
 - Git and GitHub
-- Netlify and Bolt hosting
+- Netlify, Bolt and InfinityFree hosting
 
 The website does not require a backend, database or authentication.
 
@@ -55,6 +55,9 @@ The build script copies the static website from src/ into dist/.
 
 Production:
 https://tsis01-24b032132.netlify.app/
+
+Course hosting (InfinityFree):
+https://tsis01-24b032132.infinityfree.io/
 
 Alternative deployment:
 https://t-kayerzhan-tsis01-2-vxrj.bolt.host/
