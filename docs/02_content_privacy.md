@@ -23,7 +23,7 @@ All visitor-facing content will be available in Kazakh, Russian and English. Pro
 
 - LitBook: Flutter application for organizing a personal reading library and tracking reading progress. Source: https://github.com/t-kayerzhan/litbook
 - Smart Campus: individual React/TypeScript room availability checker with room filters and booking-conflict validation. Demo: https://t-kayerzhan-pr11-imp-epnc.bolt.host
-- PawMatch: team animal adoption platform using Angular and Django REST Framework. My contribution included frontend, routing, authentication and API integration, with backend contributions. Source: https://github.com/keneskhqn/Web-Dev-Project
+- PawMatch: team animal adoption platform using Angular and Django REST Framework. My contribution included frontend, routing, authentication and API integration, with backend contributions. Demo: https://pawmatch-pi.vercel.app/login
 - University Management System: Java team project with role-based functionality, course registration and academic records. I led development and contributed to UML and design patterns. Source: https://github.com/t-kayerzhan/uni_system
 - Diabetes Prediction: team machine learning project. My role focused on exploratory data analysis, feature engineering and contributions to model evaluation. No medical prediction service will be provided on the portfolio.
 
@@ -61,3 +61,36 @@ The wording will be reviewed against the actual implementation before deployment
 ## Asset and licensing plan
 
 Create original block-inspired illustrations and use CSS or SVG for decorative elements. Do not use official Minecraft logos, textures, sounds or character assets. Record every reused asset, owner, source and license in LICENSES.md before release. Asset inventory and license checks remain pending implementation.
+
+
+## Final content and privacy update
+
+The final portfolio includes additional verified personal
+experiences and interests:
+
+- Mastercard x AIESEC KZ case championship and certificate.
+- Work & Travel experience at Santorini Restaurant in Wildwood.
+- Mathematics tutoring at Little_Harvard.
+- Student curator experience at OK_Bolashak.
+- Altyn Belgi distinction.
+- Hiking around Almaty, playing simple synthesizer melodies
+  and favourite television series: Teen Wolf.
+
+Two profile photographs, three Work & Travel photographs
+and five project screenshots were added.
+
+Personal photographs are intended for public portfolio display
+with appropriate permission. Private documents, credentials
+and restricted academic information are excluded.
+
+The implemented website uses browser localStorage for language
+preferences, day/night theme preferences and exploration progress.
+These preferences remain browser-specific.
+
+The final asset inventory is documented in LICENSES.md.
+The website itself does not implement accounts, analytics,
+a backend or personal information collection forms.
+
+The production portfolio is hosted using HTTPS on Netlify:
+
+https://tsis01-24b032132.netlify.app/

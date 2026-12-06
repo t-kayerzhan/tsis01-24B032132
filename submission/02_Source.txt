@@ -1,2 +1,6 @@
-Repository: https://github.com/
-Vibe platform project: https://
+Repository: https://github.com/t-kayerzhan/tsis01-24B032132
+Vibe platform: Bolt.new
+Vibe platform project: https://bolt.new/~/github-gaz7ghnp
+Published Bolt website: https://t-kayerzhan-tsis01-2-vxrj.bolt.host/
+Production website: https://tsis01-24b032132.netlify.app/
+Note: The Bolt editor link may require authorization.

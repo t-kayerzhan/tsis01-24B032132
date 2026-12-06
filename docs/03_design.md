@@ -45,3 +45,39 @@ NFR-01–NFR-07: responsive layout, accessibility, HTTPS, privacy, modular code 
 - diagrams/wireframe-mobile.mmd
 
 These are planned designs, not evidence of completed implementation. Update the architecture if implementation changes.
+
+## Final implementation
+
+The implemented portfolio extends the original static architecture
+without introducing a framework or backend.
+
+### Implemented components
+
+| File | Responsibility |
+|---|---|
+| src/index.html | Semantic structure, mandatory sections and interface elements |
+| src/styles.css | Responsive design, forest environment, themes and animations |
+| src/translations.js | Kazakh, Russian and English content |
+| src/app.js | Core interface behavior and language management |
+| src/adventure.js | Additional adventure-related interactive components |
+| src/assets/ | Local photographs, project screenshots, fonts and illustrations |
+| netlify.toml | Static deployment configuration |
+
+### Additional design decisions
+
+| ID | Decision | Reason |
+|---|---|---|
+| ADR-05 | Separate advanced interactions into adventure.js | Keep core behavior and extended interactions separate |
+| ADR-06 | Add day and night themes | Improve visual exploration and personalization |
+| ADR-07 | Use locally stored photographs and fonts | Avoid unnecessary external resource requests |
+| ADR-08 | Deploy directly from src using Netlify | No framework or compilation step is required |
+
+The final interface includes interactive project chests, a knowledge
+library, a skill inventory, a photo gallery, an adventure map and
+achievement notifications.
+
+The portfolio preserves the eight mandatory sections and three
+supported languages.
+
+The original diagrams describe the initial design. Additional
+features introduced during iteration 2 extend that design.

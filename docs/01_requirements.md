@@ -24,3 +24,19 @@ Iteration 1: FR-01–FR-05, FR-07–FR-08; build the core portfolio, navigation,
 Iteration 2: FR-06, FR-09–FR-10; implement chests, exploration progress and language persistence; improve accessibility, test, fix defects and deploy.
 
 The detailed prioritized backlog and acceptance criteria are in requirements.csv. All requirements are planned, not claims of completed implementation. Checkpoints and tests will be recorded only when they occur.
+
+
+## Final scope update
+
+During iteration 2, the portfolio was extended with day/night
+themes, a Knowledge Library, an interactive Skill Inventory,
+a photo gallery, an Adventure Map, achievement notifications
+and additional personal content.
+
+These enhancements complement the original requirements.
+The eight mandatory content sections, three supported languages
+and static architecture were preserved.
+
+Bolt was used for the initial prototype, followed by Claude
+and ChatGPT for further development. Netlify was selected
+for production deployment.
