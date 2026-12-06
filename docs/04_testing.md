@@ -111,3 +111,7 @@ Evidence: docs/evidence/T6/t6_11_peer_testing.png
 
 Tested deployment:
 https://6b158542d86775935183fdc4--tsis01-24b032132.netlify.app/
+
+## Final archive audit
+
+The static build and JavaScript syntax checks were rerun successfully. Static HTML markers and asset references were checked. See docs/evidence/T6/final_static_checks.txt. The browser executable was unavailable for a fresh automated run. FAIL in tests.csv includes acceptance criteria not fully established by the available evidence; it does not necessarily indicate an observed functional defect.

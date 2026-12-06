@@ -90,3 +90,7 @@ Relevant commits:
 - d694d36: Update netlify.toml
 
 Netlify remains the primary production URL.
+
+## Course hosting requirement
+
+InfinityFree deployment is required by the Lesson 14 task. No InfinityFree deployment evidence was supplied. The Netlify and Bolt public URLs are recorded above; the InfinityFree upload, HTTPS confirmation and final hosted retest remain outstanding.

@@ -1,0 +1,9 @@
+2026-12-06 — archive source audit
+Build npm run build: success.
+node --check: app.js, adventure.js, translations.js success.
+Source and dist file tree compared: identical.
+Sections: ['intro', 'education', 'subjects', 'activities', 'projects', 'plans', 'contact', 'privacy']
+Test IDs: ['lang-kk', 'lang-ru', 'lang-en', 'menu']
+Missing static src references: []
+All static imgs have alt: True
+Browser launch unavailable in this execution environment; browser tests were not rerun.

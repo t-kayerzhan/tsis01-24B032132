@@ -2,12 +2,21 @@
   "student_id": "24B032132",
   "full_name": "Tanzilya Kayerzhan",
   "group": "SE (Thu 14:00–17:00)",
-  "site_url": "https://",
+  "site_url": "https://tsis01-24b032132.netlify.app/",
   "repo_url": "https://github.com/t-kayerzhan/tsis01-24B032132",
   "release_tag": "v1.0",
   "vibe_platform": "Bolt.new",
-  "vibe_project_url": "",
-  "languages": ["kk", "ru", "en"],
+  "vibe_project_url": "https://bolt.new/~/github-gaz7ghnp",
+  "languages": [
+    "kk",
+    "ru",
+    "en"
+  ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "Browser preferences and progress are local to each browser.",
+    "External project availability depends on third-party hosts.",
+    "Bolt editor may require authorization.",
+    "InfinityFree deployment not yet evidenced."
+  ]
 }

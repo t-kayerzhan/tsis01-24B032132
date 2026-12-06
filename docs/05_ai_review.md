@@ -23,15 +23,15 @@ accepted without inspection.
 
 | ID | Suggestion | Decision | Reason | Evidence (commit, file, test) |
 | --- | --- | --- | --- | --- |
-| R-01 | Use a static website without a backend | Accepted | Satisfies the requirements without unnecessary complexity | src/, 7872f2f |
-| R-02 | Use the first Bolt visual design as the final design | Rejected | The prototype was functional but visually too basic | docs/evidence/T4/t4_first_output.png |
-| R-03 | Redesign the hero using original forest-inspired visuals | Accepted | Better matches the intended visual identity | docs/evidence/T5/t5_11_redesigned_hero_day.png |
-| R-04 | Include day/night mode, interactive chests and exploration progress | Accepted | Improves interaction and supports the second iteration | 754cf55 |
-| R-05 | Use local storage for preferences and progress | Accepted | Allows persistence without a backend or user account | src/app.js |
-| R-06 | Accept generated translations without further review | Rejected | Several translations required manual correction | src/translations.js, 754cf55 |
-| R-07 | Use original illustrations and locally hosted fonts | Accepted | Supports the visual concept without copying proprietary game assets | src/assets/ |
-| R-08 | Publish the static website directly from src/ | Accepted | No framework or build command is required | netlify.toml, 8b027f8 |
-| R-09 | Improve extracurricular descriptions in three languages | Accepted | Makes the portfolio more informative and personal | d0bdf26, src/translations.js |
+| R-01 | Use a static website without a backend | accepted | Satisfies the requirements without unnecessary complexity | src/, 7872f2f |
+| R-02 | Use the first Bolt visual design as the final design | rejected | The prototype was functional but visually too basic | docs/evidence/T4/t4_first_output.png |
+| R-03 | Redesign the hero using original forest-inspired visuals | accepted | Better matches the intended visual identity | docs/evidence/T5/t5_11_redesigned_hero_day.png |
+| R-04 | Include day/night mode, interactive chests and exploration progress | accepted | Improves interaction and supports the second iteration | 754cf55 |
+| R-05 | Use local storage for preferences and progress | accepted | Allows persistence without a backend or user account | src/app.js |
+| R-06 | Accept generated translations without further review | rejected | Several translations required manual correction | src/translations.js, 754cf55 |
+| R-07 | Use original illustrations and locally hosted fonts | accepted | Supports the visual concept without copying proprietary game assets | src/assets/ |
+| R-08 | Publish the static website directly from src/ | corrected | Bolt required a build command; a dependency-free copy script now publishes dist/ | netlify.toml, 8b027f8 |
+| R-09 | Improve extracurricular descriptions in three languages | accepted | Makes the portfolio more informative and personal | d0bdf26, src/translations.js |
 
 AI-generated code and suggestions were reviewed against
 the requirements. Test claims were not treated as confirmed

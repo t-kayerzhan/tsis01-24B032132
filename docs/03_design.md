@@ -90,3 +90,7 @@ Their screenshots are preserved in docs/evidence/T3/.
 Editable Mermaid diagrams were reconstructed to reflect
 the final implementation. The original screenshots remain
 evidence of the initial design stage.
+
+## Build compatibility update
+
+The current build.cjs copies src/ into dist/ and netlify.toml publishes dist/ using npm run build. The deployable website remains vanilla HTML/CSS/JS.
